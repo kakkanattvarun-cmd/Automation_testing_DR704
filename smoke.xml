@@ -1,0 +1,8 @@
+<suite name="DR704 Smoke Suite">
+    <test name="Smoke Tests">
+        <classes>
+            <class name="org.dr704.tests.ProductDetailsTest"/>
+            <class name="org.dr704.runners.SmokeRunner"/>
+        </classes>
+    </test>
+</suite>

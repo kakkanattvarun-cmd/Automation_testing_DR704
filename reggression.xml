@@ -1,0 +1,11 @@
+<suite name="DR704 Regression Suite">
+    <test name="Regression Tests">
+        <classes>
+            <class name="org.dr704.tests.ExcelSearch"/>
+            <class name="org.dr704.tests.ProductDetailsTest"/>
+            <class name="org.dr704.tests.ContactUsTest"/>
+            <class name="org.dr704.tests.CartTest"/>
+            <class name="org.dr704.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
